@@ -1,0 +1,2 @@
+# 2026-12-08T08:08:00Z
+kaj1/inventory-service@sha256:62da52be91c377be793f28ba4622a64b820a7be9cf1430280b4894ced0b9fdbf

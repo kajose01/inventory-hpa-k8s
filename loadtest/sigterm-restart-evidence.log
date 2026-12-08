@@ -1,0 +1,11 @@
+# SIGTERM and restart evidence 2026-12-08T08:11:06Z
+pod "inventory-service-5f7468ff67-d7b67" deleted from inventory namespace
+== logs of the terminated pod inventory-service-5f7468ff67-d7b67
+inventory-service listening on 3000
+deployment "inventory-service" successfully rolled out
+NAME                                 READY   STATUS    RESTARTS      AGE
+inventory-service-5f7468ff67-295sr   1/1     Running   0             33s
+inventory-service-5f7468ff67-hkh2v   1/1     Running   4 (37m ago)   17d
+inventory-service-5f7468ff67-vtcf9   1/1     Running   4 (37m ago)   17d
+== startupProbe
+

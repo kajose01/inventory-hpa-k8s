@@ -1,0 +1,18 @@
+# Only pods labelled inventory-client=true may reach the service on 3000.
+# Callers: the load-test pod (loadtest/run.sh labels it) and any future in-cluster client.
+# Kubelet probes and the metrics path are node-to-pod/kubelet traffic, not pod-to-pod.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: inventory-allow-clients
+  namespace: inventory
+spec:
+  podSelector:
+    matchLabels: { app: inventory-service }
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels: { inventory-client: "true" }
+      ports:
+        - { protocol: TCP, port: 3000 }
