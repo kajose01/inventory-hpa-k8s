@@ -1,0 +1,7 @@
+inventory-service-8559b895c5-4tm2j created=2026-12-08T09:58:28Z ready=2026-12-08T09:58:32Z
+inventory-service-8559b895c5-gwd9h created=2026-12-08T08:49:46Z ready=2026-12-08T08:49:49Z
+inventory-service-8559b895c5-m2m9p created=2026-12-08T09:58:28Z ready=2026-12-08T09:58:32Z
+inventory-service-8559b895c5-mbkkk created=2026-12-08T08:49:49Z ready=2026-12-08T08:49:52Z
+inventory-service-8559b895c5-s7vxt created=2026-12-08T09:58:43Z ready=2026-12-08T09:58:46Z
+inventory-service-8559b895c5-vf2hb created=2026-12-08T08:50:01Z ready=2026-12-08T08:50:04Z
+inventory-service-8559b895c5-vzx8x created=2026-12-08T09:58:43Z ready=2026-12-08T09:58:46Z

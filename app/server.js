@@ -20,7 +20,7 @@ const send = (res, code, body) => {
   res.end(JSON.stringify(body));
 };
 
-http.createServer((req, res) => {
+const server = http.createServer((req, res) => {
   const url = req.url.split('?')[0];
   if (url === '/health') return send(res, 200, { status: 'ok' });
   if (url === '/items') return send(res, 200, items);
@@ -31,4 +31,19 @@ http.createServer((req, res) => {
   }
   if (url === '/cpu') return send(res, 200, { hash: burn(100), host: process.env.HOSTNAME });
   send(res, 404, { error: 'not found' });
-}).listen(3000, () => console.log('inventory-service listening on 3000'));
+});
+
+module.exports = { server, burn };
+
+if (require.main === module) {
+  server.listen(3000, () => console.log('inventory-service listening on 3000'));
+  // Kubernetes sends SIGTERM; node is PID 1 (CMD ["node", ...]) so it receives it directly.
+  const shutdown = (sig) => {
+    console.log(`${sig} received: draining and closing`);
+    server.close(() => { console.log('server closed, exit 0'); process.exit(0); });
+    server.closeIdleConnections();
+    setTimeout(() => { console.log('drain timeout, exit 1'); process.exit(1); }, 10000).unref();
+  };
+  process.on('SIGTERM', () => shutdown('SIGTERM'));
+  process.on('SIGINT', () => shutdown('SIGINT'));
+}

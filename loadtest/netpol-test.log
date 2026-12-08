@@ -1,0 +1,6 @@
+== labelled client (retries: a new pod may need a few seconds before the policy admits it)
+  reached on attempt 1
+  PASS labelled client allowed
+== unlabelled client
+  PASS unlabelled client blocked
+== RESULT: PASS

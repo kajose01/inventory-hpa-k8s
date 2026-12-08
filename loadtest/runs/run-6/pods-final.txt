@@ -1,0 +1,6 @@
+NAME                                 READY   STATUS        RESTARTS   AGE     IP            NODE              NOMINATED NODE   READINESS GATES
+inventory-service-8559b895c5-gwd9h   1/1     Running       0          63m     10.42.0.177   ip-172-31-27-20   <none>           <none>
+inventory-service-8559b895c5-kdskz   1/1     Terminating   0          3m3s    10.42.0.242   ip-172-31-27-20   <none>           <none>
+inventory-service-8559b895c5-mbkkk   1/1     Running       0          63m     10.42.0.178   ip-172-31-27-20   <none>           <none>
+inventory-service-8559b895c5-vf2hb   1/1     Running       0          63m     10.42.0.179   ip-172-31-27-20   <none>           <none>
+inventory-service-8559b895c5-zbb8b   1/1     Terminating   0          3m18s   10.42.0.238   ip-172-31-27-20   <none>           <none>

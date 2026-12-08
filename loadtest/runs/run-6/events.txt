@@ -1,0 +1,255 @@
+LAST SEEN   TYPE     REASON              OBJECT                                    MESSAGE
+40m         Normal   Scheduled           pod/inventory-service-8559b895c5-kx65j    Successfully assigned inventory/inventory-service-8559b895c5-kx65j to ip-172-31-27-20
+42m         Normal   Scheduled           pod/lg-test                               Successfully assigned inventory/lg-test to ip-172-31-27-20
+7m3s        Normal   Scheduled           pod/inventory-service-8559b895c5-tr27k    Successfully assigned inventory/inventory-service-8559b895c5-tr27k to ip-172-31-27-20
+7m46s       Normal   Scheduled           pod/load-gen                              Successfully assigned inventory/load-gen to ip-172-31-27-20
+7m2s        Normal   Scheduled           pod/inventory-service-8559b895c5-wpf2g    Successfully assigned inventory/inventory-service-8559b895c5-wpf2g to ip-172-31-27-20
+39m         Normal   Scheduled           pod/inventory-service-8559b895c5-wz9kh    Successfully assigned inventory/inventory-service-8559b895c5-wz9kh to ip-172-31-27-20
+3m2s        Normal   Scheduled           pod/inventory-service-8559b895c5-tpz5f    Successfully assigned inventory/inventory-service-8559b895c5-tpz5f to ip-172-31-27-20
+39m         Normal   Scheduled           pod/inventory-service-8559b895c5-4n272    Successfully assigned inventory/inventory-service-8559b895c5-4n272 to ip-172-31-27-20
+7m18s       Normal   Scheduled           pod/inventory-service-8559b895c5-pv67b    Successfully assigned inventory/inventory-service-8559b895c5-pv67b to ip-172-31-27-20
+19m         Normal   Scheduled           pod/inventory-service-8559b895c5-ptg42    Successfully assigned inventory/inventory-service-8559b895c5-ptg42 to ip-172-31-27-20
+19m         Normal   Scheduled           pod/inventory-service-8559b895c5-phch8    Successfully assigned inventory/inventory-service-8559b895c5-phch8 to ip-172-31-27-20
+19m         Normal   Scheduled           pod/inventory-service-8559b895c5-x7g5x    Successfully assigned inventory/inventory-service-8559b895c5-x7g5x to ip-172-31-27-20
+40m         Normal   Scheduled           pod/inventory-service-8559b895c5-4pggp    Successfully assigned inventory/inventory-service-8559b895c5-4pggp to ip-172-31-27-20
+15m         Normal   Scheduled           pod/inventory-service-8559b895c5-nrsxb    Successfully assigned inventory/inventory-service-8559b895c5-nrsxb to ip-172-31-27-20
+3m17s       Normal   Scheduled           pod/inventory-service-8559b895c5-mgg9s    Successfully assigned inventory/inventory-service-8559b895c5-mgg9s to ip-172-31-27-20
+3m17s       Normal   Scheduled           pod/inventory-service-8559b895c5-zbb8b    Successfully assigned inventory/inventory-service-8559b895c5-zbb8b to ip-172-31-27-20
+40m         Normal   Scheduled           pod/inventory-service-8559b895c5-dfns4    Successfully assigned inventory/inventory-service-8559b895c5-dfns4 to ip-172-31-27-20
+19m         Normal   Scheduled           pod/inventory-service-8559b895c5-4wgrz    Successfully assigned inventory/inventory-service-8559b895c5-4wgrz to ip-172-31-27-20
+15m         Normal   Scheduled           pod/inventory-service-8559b895c5-f4wv9    Successfully assigned inventory/inventory-service-8559b895c5-f4wv9 to ip-172-31-27-20
+19m         Normal   Scheduled           pod/inventory-service-8559b895c5-fqdw7    Successfully assigned inventory/inventory-service-8559b895c5-fqdw7 to ip-172-31-27-20
+3m17s       Normal   Scheduled           pod/inventory-service-8559b895c5-lkf8c    Successfully assigned inventory/inventory-service-8559b895c5-lkf8c to ip-172-31-27-20
+19m         Normal   Scheduled           pod/inventory-service-8559b895c5-vjzs2    Successfully assigned inventory/inventory-service-8559b895c5-vjzs2 to ip-172-31-27-20
+7m3s        Normal   Scheduled           pod/inventory-service-8559b895c5-6vb4s    Successfully assigned inventory/inventory-service-8559b895c5-6vb4s to ip-172-31-27-20
+16m         Normal   Scheduled           pod/load-gen                              Successfully assigned inventory/load-gen to ip-172-31-27-20
+3m58s       Normal   Scheduled           pod/load-gen                              Successfully assigned inventory/load-gen to ip-172-31-27-20
+3m17s       Normal   Scheduled           pod/inventory-service-8559b895c5-bl2cn    Successfully assigned inventory/inventory-service-8559b895c5-bl2cn to ip-172-31-27-20
+7m3s        Normal   Scheduled           pod/inventory-service-8559b895c5-hh2jv    Successfully assigned inventory/inventory-service-8559b895c5-hh2jv to ip-172-31-27-20
+3m2s        Normal   Scheduled           pod/inventory-service-8559b895c5-7rgfh    Successfully assigned inventory/inventory-service-8559b895c5-7rgfh to ip-172-31-27-20
+7m18s       Normal   Scheduled           pod/inventory-service-8559b895c5-b78jv    Successfully assigned inventory/inventory-service-8559b895c5-b78jv to ip-172-31-27-20
+20m         Normal   Scheduled           pod/load-gen                              Successfully assigned inventory/load-gen to ip-172-31-27-20
+15m         Normal   Scheduled           pod/inventory-service-8559b895c5-kgnbr    Successfully assigned inventory/inventory-service-8559b895c5-kgnbr to ip-172-31-27-20
+19m         Normal   Scheduled           pod/inventory-service-8559b895c5-g2bdw    Successfully assigned inventory/inventory-service-8559b895c5-g2bdw to ip-172-31-27-20
+15m         Normal   Scheduled           pod/inventory-service-8559b895c5-895k9    Successfully assigned inventory/inventory-service-8559b895c5-895k9 to ip-172-31-27-20
+15m         Normal   Scheduled           pod/inventory-service-8559b895c5-kg86q    Successfully assigned inventory/inventory-service-8559b895c5-kg86q to ip-172-31-27-20
+3m2s        Normal   Scheduled           pod/inventory-service-8559b895c5-kdskz    Successfully assigned inventory/inventory-service-8559b895c5-kdskz to ip-172-31-27-20
+40m         Normal   Scheduled           pod/inventory-service-8559b895c5-kk9n2    Successfully assigned inventory/inventory-service-8559b895c5-kk9n2 to ip-172-31-27-20
+7m2s        Normal   Scheduled           pod/inventory-service-8559b895c5-h68f9    Successfully assigned inventory/inventory-service-8559b895c5-h68f9 to ip-172-31-27-20
+15m         Normal   Scheduled           pod/inventory-service-8559b895c5-9tb42    Successfully assigned inventory/inventory-service-8559b895c5-9tb42 to ip-172-31-27-20
+39m         Normal   Scheduled           pod/inventory-service-8559b895c5-ktjzm    Successfully assigned inventory/inventory-service-8559b895c5-ktjzm to ip-172-31-27-20
+40m         Normal   Scheduled           pod/load-gen                              Successfully assigned inventory/load-gen to ip-172-31-27-20
+15m         Normal   Scheduled           pod/inventory-service-8559b895c5-b59x9    Successfully assigned inventory/inventory-service-8559b895c5-b59x9 to ip-172-31-27-20
+42m         Normal   Pulled              pod/lg-test                               Container image "busybox:1.36" already present on machine and can be accessed by the pod
+42m         Normal   Created             pod/lg-test                               Container created
+42m         Normal   Started             pod/lg-test                               Container started
+40m         Normal   Pulled              pod/load-gen                              Container image "busybox:1.36" already present on machine and can be accessed by the pod
+40m         Normal   Created             pod/load-gen                              Container created
+40m         Normal   Started             pod/load-gen                              Container started
+40m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-kk9n2
+40m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-4pggp
+40m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-dfns4
+40m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-kx65j
+40m         Normal   Created             pod/inventory-service-8559b895c5-kx65j    Container created
+40m         Normal   Started             pod/inventory-service-8559b895c5-dfns4    Container started
+40m         Normal   Pulled              pod/inventory-service-8559b895c5-kx65j    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+40m         Normal   Created             pod/inventory-service-8559b895c5-kk9n2    Container created
+40m         Normal   Created             pod/inventory-service-8559b895c5-4pggp    Container created
+40m         Normal   Pulled              pod/inventory-service-8559b895c5-4pggp    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+40m         Normal   Pulled              pod/inventory-service-8559b895c5-kk9n2    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+40m         Normal   Pulled              pod/inventory-service-8559b895c5-dfns4    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+40m         Normal   Created             pod/inventory-service-8559b895c5-dfns4    Container created
+40m         Normal   Started             pod/inventory-service-8559b895c5-kk9n2    Container started
+40m         Normal   Started             pod/inventory-service-8559b895c5-kx65j    Container started
+40m         Normal   Started             pod/inventory-service-8559b895c5-4pggp    Container started
+39m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-ktjzm
+39m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-wz9kh
+39m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-4n272
+39m         Normal   Pulled              pod/inventory-service-8559b895c5-4n272    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+39m         Normal   Created             pod/inventory-service-8559b895c5-4n272    Container created
+39m         Normal   Created             pod/inventory-service-8559b895c5-wz9kh    Container created
+39m         Normal   Pulled              pod/inventory-service-8559b895c5-wz9kh    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+39m         Normal   Pulled              pod/inventory-service-8559b895c5-ktjzm    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+39m         Normal   Started             pod/inventory-service-8559b895c5-4n272    Container started
+39m         Normal   Created             pod/inventory-service-8559b895c5-ktjzm    Container created
+39m         Normal   Started             pod/inventory-service-8559b895c5-wz9kh    Container started
+39m         Normal   Started             pod/inventory-service-8559b895c5-ktjzm    Container started
+38m         Normal   Killing             pod/load-gen                              Stopping container load-gen
+36m         Normal   Killing             pod/inventory-service-8559b895c5-ktjzm    Stopping container inventory-service
+36m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-ktjzm
+36m         Normal   ScalingReplicaSet   deployment/inventory-service              Scaled down replica set inventory-service-8559b895c5 from 10 to 7
+36m         Normal   SuccessfulRescale   horizontalpodautoscaler/inventory-hpa     New size: 7; reason: All metrics below target
+36m         Normal   Killing             pod/inventory-service-8559b895c5-wz9kh    Stopping container inventory-service
+36m         Normal   Killing             pod/inventory-service-8559b895c5-4n272    Stopping container inventory-service
+36m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-4n272
+36m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-wz9kh
+36m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-kx65j
+36m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-dfns4
+36m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-4pggp
+36m         Normal   Killing             pod/inventory-service-8559b895c5-4pggp    Stopping container inventory-service
+36m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-kk9n2
+36m         Normal   Killing             pod/inventory-service-8559b895c5-kx65j    Stopping container inventory-service
+36m         Normal   ScalingReplicaSet   deployment/inventory-service              Scaled down replica set inventory-service-8559b895c5 from 7 to 3
+36m         Normal   Killing             pod/inventory-service-8559b895c5-dfns4    Stopping container inventory-service
+36m         Normal   Killing             pod/inventory-service-8559b895c5-kk9n2    Stopping container inventory-service
+20m         Normal   Created             pod/load-gen                              Container created
+20m         Normal   Pulled              pod/load-gen                              Container image "busybox:1.36" already present on machine and can be accessed by the pod
+20m         Normal   Started             pod/load-gen                              Container started
+19m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-vjzs2
+19m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-ptg42
+19m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-4wgrz
+19m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-x7g5x
+19m         Normal   Pulled              pod/inventory-service-8559b895c5-vjzs2    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+19m         Normal   Started             pod/inventory-service-8559b895c5-ptg42    Container started
+19m         Normal   Created             pod/inventory-service-8559b895c5-ptg42    Container created
+19m         Normal   Pulled              pod/inventory-service-8559b895c5-ptg42    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+19m         Normal   Created             pod/inventory-service-8559b895c5-x7g5x    Container created
+19m         Normal   Pulled              pod/inventory-service-8559b895c5-x7g5x    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+19m         Normal   Created             pod/inventory-service-8559b895c5-vjzs2    Container created
+19m         Normal   Started             pod/inventory-service-8559b895c5-vjzs2    Container started
+19m         Normal   Started             pod/inventory-service-8559b895c5-x7g5x    Container started
+19m         Normal   Pulled              pod/inventory-service-8559b895c5-4wgrz    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+19m         Normal   Created             pod/inventory-service-8559b895c5-4wgrz    Container created
+19m         Normal   Started             pod/inventory-service-8559b895c5-4wgrz    Container started
+19m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-g2bdw
+19m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-fqdw7
+19m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-phch8
+19m         Normal   Pulled              pod/inventory-service-8559b895c5-phch8    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+19m         Normal   Started             pod/inventory-service-8559b895c5-fqdw7    Container started
+19m         Normal   Created             pod/inventory-service-8559b895c5-phch8    Container created
+19m         Normal   Pulled              pod/inventory-service-8559b895c5-g2bdw    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+19m         Normal   Created             pod/inventory-service-8559b895c5-fqdw7    Container created
+19m         Normal   Pulled              pod/inventory-service-8559b895c5-fqdw7    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+19m         Normal   Created             pod/inventory-service-8559b895c5-g2bdw    Container created
+19m         Normal   Started             pod/inventory-service-8559b895c5-g2bdw    Container started
+19m         Normal   Started             pod/inventory-service-8559b895c5-phch8    Container started
+18m         Normal   Killing             pod/load-gen                              Stopping container load-gen
+16m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-vjzs2
+16m         Normal   Killing             pod/inventory-service-8559b895c5-ptg42    Stopping container inventory-service
+16m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-4wgrz
+16m         Normal   Killing             pod/inventory-service-8559b895c5-vjzs2    Stopping container inventory-service
+16m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-phch8
+16m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-g2bdw
+16m         Normal   Killing             pod/inventory-service-8559b895c5-x7g5x    Stopping container inventory-service
+16m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-fqdw7
+16m         Normal   Killing             pod/inventory-service-8559b895c5-fqdw7    Stopping container inventory-service
+16m         Normal   Killing             pod/inventory-service-8559b895c5-4wgrz    Stopping container inventory-service
+16m         Normal   Killing             pod/inventory-service-8559b895c5-g2bdw    Stopping container inventory-service
+16m         Normal   Killing             pod/inventory-service-8559b895c5-phch8    Stopping container inventory-service
+16m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-x7g5x
+16m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-ptg42
+16m         Normal   Pulled              pod/load-gen                              Container image "busybox:1.36" already present on machine and can be accessed by the pod
+16m         Normal   Started             pod/load-gen                              Container started
+16m         Normal   Created             pod/load-gen                              Container created
+15m         Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   Created pod: inventory-service-8559b895c5-kgnbr
+15m         Normal   Created             pod/inventory-service-8559b895c5-kg86q    Container created
+15m         Normal   Created             pod/inventory-service-8559b895c5-kgnbr    Container created
+15m         Normal   Created             pod/inventory-service-8559b895c5-nrsxb    Container created
+15m         Normal   Started             pod/inventory-service-8559b895c5-kg86q    Container started
+15m         Normal   Started             pod/inventory-service-8559b895c5-895k9    Container started
+15m         Normal   Started             pod/inventory-service-8559b895c5-kgnbr    Container started
+15m         Normal   Pulled              pod/inventory-service-8559b895c5-nrsxb    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+15m         Normal   Pulled              pod/inventory-service-8559b895c5-895k9    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+15m         Normal   Pulled              pod/inventory-service-8559b895c5-kg86q    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+15m         Normal   Created             pod/inventory-service-8559b895c5-895k9    Container created
+15m         Normal   Pulled              pod/inventory-service-8559b895c5-kgnbr    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+15m         Normal   Started             pod/inventory-service-8559b895c5-nrsxb    Container started
+15m         Normal   Pulled              pod/inventory-service-8559b895c5-f4wv9    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+15m         Normal   Started             pod/inventory-service-8559b895c5-b59x9    Container started
+15m         Normal   Created             pod/inventory-service-8559b895c5-b59x9    Container created
+15m         Normal   Pulled              pod/inventory-service-8559b895c5-b59x9    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+15m         Normal   Created             pod/inventory-service-8559b895c5-f4wv9    Container created
+15m         Normal   Started             pod/inventory-service-8559b895c5-f4wv9    Container started
+15m         Normal   Started             pod/inventory-service-8559b895c5-9tb42    Container started
+15m         Normal   Created             pod/inventory-service-8559b895c5-9tb42    Container created
+15m         Normal   Pulled              pod/inventory-service-8559b895c5-9tb42    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+14m         Normal   Killing             pod/load-gen                              Stopping container load-gen
+12m         Normal   Killing             pod/inventory-service-8559b895c5-kgnbr    Stopping container inventory-service
+12m         Normal   Killing             pod/inventory-service-8559b895c5-b59x9    Stopping container inventory-service
+12m         Normal   ScalingReplicaSet   deployment/inventory-service              Scaled down replica set inventory-service-8559b895c5 from 10 to 6
+12m         Normal   Killing             pod/inventory-service-8559b895c5-f4wv9    Stopping container inventory-service
+12m         Normal   Killing             pod/inventory-service-8559b895c5-kg86q    Stopping container inventory-service
+12m         Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   Deleted pod: inventory-service-8559b895c5-kg86q
+12m         Normal   SuccessfulRescale   horizontalpodautoscaler/inventory-hpa     New size: 6; reason: All metrics below target
+12m         Normal   ScalingReplicaSet   deployment/inventory-service              Scaled down replica set inventory-service-8559b895c5 from 6 to 3
+12m         Normal   Killing             pod/inventory-service-8559b895c5-9tb42    Stopping container inventory-service
+12m         Normal   Killing             pod/inventory-service-8559b895c5-nrsxb    Stopping container inventory-service
+12m         Normal   Killing             pod/inventory-service-8559b895c5-895k9    Stopping container inventory-service
+7m46s       Normal   Created             pod/load-gen                              Container created
+7m46s       Normal   Pulled              pod/load-gen                              Container image "busybox:1.36" already present on machine and can be accessed by the pod
+7m46s       Normal   Started             pod/load-gen                              Container started
+7m18s       Normal   SuccessfulRescale   horizontalpodautoscaler/inventory-hpa     New size: 5; reason: cpu resource utilization (percentage of request) above target
+7m18s       Normal   SuccessfulCreate    replicaset/inventory-service-8559b895c5   (combined from similar events): Created pod: inventory-service-8559b895c5-b78jv
+7m18s       Normal   ScalingReplicaSet   deployment/inventory-service              Scaled up replica set inventory-service-8559b895c5 from 3 to 5
+7m17s       Normal   Pulled              pod/inventory-service-8559b895c5-pv67b    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+7m17s       Normal   Started             pod/inventory-service-8559b895c5-b78jv    Container started
+7m17s       Normal   Created             pod/inventory-service-8559b895c5-b78jv    Container created
+7m17s       Normal   Pulled              pod/inventory-service-8559b895c5-b78jv    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+7m17s       Normal   Created             pod/inventory-service-8559b895c5-pv67b    Container created
+7m17s       Normal   Started             pod/inventory-service-8559b895c5-pv67b    Container started
+7m3s        Normal   ScalingReplicaSet   deployment/inventory-service              Scaled up replica set inventory-service-8559b895c5 from 5 to 10
+7m2s        Normal   Pulled              pod/inventory-service-8559b895c5-6vb4s    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+7m2s        Normal   Pulled              pod/inventory-service-8559b895c5-h68f9    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+7m2s        Normal   Created             pod/inventory-service-8559b895c5-6vb4s    Container created
+7m2s        Normal   Pulled              pod/inventory-service-8559b895c5-tr27k    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+7m2s        Normal   Pulled              pod/inventory-service-8559b895c5-wpf2g    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+7m2s        Normal   Pulled              pod/inventory-service-8559b895c5-hh2jv    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+7m1s        Normal   Created             pod/inventory-service-8559b895c5-tr27k    Container created
+7m1s        Normal   Created             pod/inventory-service-8559b895c5-wpf2g    Container created
+7m1s        Normal   Created             pod/inventory-service-8559b895c5-h68f9    Container created
+7m1s        Normal   Started             pod/inventory-service-8559b895c5-tr27k    Container started
+7m1s        Normal   Created             pod/inventory-service-8559b895c5-hh2jv    Container created
+7m1s        Normal   Started             pod/inventory-service-8559b895c5-wpf2g    Container started
+7m1s        Normal   Started             pod/inventory-service-8559b895c5-h68f9    Container started
+7m1s        Normal   Started             pod/inventory-service-8559b895c5-hh2jv    Container started
+7m1s        Normal   Started             pod/inventory-service-8559b895c5-6vb4s    Container started
+5m54s       Normal   Killing             pod/load-gen                              Stopping container load-gen
+4m3s        Normal   Killing             pod/inventory-service-8559b895c5-tr27k    Stopping container inventory-service
+4m3s        Normal   ScalingReplicaSet   deployment/inventory-service              Scaled down replica set inventory-service-8559b895c5 from 10 to 3
+4m3s        Normal   Killing             pod/inventory-service-8559b895c5-b78jv    Stopping container inventory-service
+4m3s        Normal   Killing             pod/inventory-service-8559b895c5-6vb4s    Stopping container inventory-service
+4m3s        Normal   Killing             pod/inventory-service-8559b895c5-hh2jv    Stopping container inventory-service
+4m3s        Normal   Killing             pod/inventory-service-8559b895c5-wpf2g    Stopping container inventory-service
+4m3s        Normal   Killing             pod/inventory-service-8559b895c5-pv67b    Stopping container inventory-service
+4m3s        Normal   Killing             pod/inventory-service-8559b895c5-h68f9    Stopping container inventory-service
+3m58s       Normal   Pulled              pod/load-gen                              Container image "busybox:1.36" already present on machine and can be accessed by the pod
+3m58s       Normal   Started             pod/load-gen                              Container started
+3m58s       Normal   Created             pod/load-gen                              Container created
+3m18s       Normal   SuccessfulRescale   horizontalpodautoscaler/inventory-hpa     New size: 7; reason: cpu resource utilization (percentage of request) above target
+3m18s       Normal   ScalingReplicaSet   deployment/inventory-service              Scaled up replica set inventory-service-8559b895c5 from 3 to 7
+3m17s       Normal   Started             pod/inventory-service-8559b895c5-zbb8b    Container started
+3m17s       Normal   Started             pod/inventory-service-8559b895c5-bl2cn    Container started
+3m17s       Normal   Pulled              pod/inventory-service-8559b895c5-lkf8c    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+3m17s       Normal   Pulled              pod/inventory-service-8559b895c5-bl2cn    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+3m17s       Normal   Created             pod/inventory-service-8559b895c5-bl2cn    Container created
+3m17s       Normal   Created             pod/inventory-service-8559b895c5-zbb8b    Container created
+3m17s       Normal   Created             pod/inventory-service-8559b895c5-mgg9s    Container created
+3m17s       Normal   Created             pod/inventory-service-8559b895c5-lkf8c    Container created
+3m17s       Normal   Pulled              pod/inventory-service-8559b895c5-mgg9s    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+3m17s       Normal   Pulled              pod/inventory-service-8559b895c5-zbb8b    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+3m16s       Normal   Started             pod/inventory-service-8559b895c5-mgg9s    Container started
+3m16s       Normal   Started             pod/inventory-service-8559b895c5-lkf8c    Container started
+3m3s        Normal   ScalingReplicaSet   deployment/inventory-service              Scaled up replica set inventory-service-8559b895c5 from 7 to 10
+3m3s        Normal   SuccessfulRescale   horizontalpodautoscaler/inventory-hpa     New size: 10; reason: cpu resource utilization (percentage of request) above target
+3m2s        Normal   Pulled              pod/inventory-service-8559b895c5-kdskz    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+3m2s        Normal   Created             pod/inventory-service-8559b895c5-7rgfh    Container created
+3m2s        Normal   Pulled              pod/inventory-service-8559b895c5-7rgfh    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+3m2s        Normal   Created             pod/inventory-service-8559b895c5-tpz5f    Container created
+3m2s        Normal   Started             pod/inventory-service-8559b895c5-kdskz    Container started
+3m2s        Normal   Pulled              pod/inventory-service-8559b895c5-tpz5f    Container image "kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0" already present on machine and can be accessed by the pod
+3m2s        Normal   Created             pod/inventory-service-8559b895c5-kdskz    Container created
+3m1s        Normal   Started             pod/inventory-service-8559b895c5-7rgfh    Container started
+3m1s        Normal   Started             pod/inventory-service-8559b895c5-tpz5f    Container started
+115s        Normal   Killing             pod/load-gen                              Stopping container load-gen
+17s         Normal   Killing             pod/inventory-service-8559b895c5-bl2cn    Stopping container inventory-service
+17s         Normal   Killing             pod/inventory-service-8559b895c5-lkf8c    Stopping container inventory-service
+17s         Normal   ScalingReplicaSet   deployment/inventory-service              Scaled down replica set inventory-service-8559b895c5 from 10 to 5
+17s         Normal   Killing             pod/inventory-service-8559b895c5-mgg9s    Stopping container inventory-service
+17s         Normal   SuccessfulRescale   horizontalpodautoscaler/inventory-hpa     New size: 5; reason: All metrics below target
+17s         Normal   Killing             pod/inventory-service-8559b895c5-tpz5f    Stopping container inventory-service
+17s         Normal   Killing             pod/inventory-service-8559b895c5-7rgfh    Stopping container inventory-service
+2s          Normal   SuccessfulRescale   horizontalpodautoscaler/inventory-hpa     New size: 3; reason: All metrics below target
+2s          Normal   ScalingReplicaSet   deployment/inventory-service              Scaled down replica set inventory-service-8559b895c5 from 5 to 3
+2s          Normal   SuccessfulDelete    replicaset/inventory-service-8559b895c5   (combined from similar events): Deleted pod: inventory-service-8559b895c5-kdskz
+2s          Normal   Killing             pod/inventory-service-8559b895c5-zbb8b    Stopping container inventory-service
+2s          Normal   Killing             pod/inventory-service-8559b895c5-kdskz    Stopping container inventory-service
