@@ -21,8 +21,8 @@ Prerequisites: a Kubernetes cluster with metrics-server (k3s includes it), `kube
 
 ```bash
 # 1. Build and push the image
-docker build -t kaj1/inventory-service:1.0 app/
-docker push kaj1/inventory-service:1.0
+docker build -t kaj1/inventory-service:1.2 app/
+docker push kaj1/inventory-service:1.2
 
 # 2. Deploy
 kubectl apply -f k8s/namespace.yaml
@@ -114,7 +114,7 @@ Not covered: the SIGTERM handler is verified only by the pod-deletion log (`load
 |---|---|---|
 | startupProbe | `/health`, every 2 s, up to 30 failures (60 s) before liveness applies | `k8s/deployment.yaml`, `loadtest/sigterm-restart-evidence.log` |
 | SIGTERM handling | `server.js` closes the server and exits 0 on SIGTERM; `preStop` sleeps 5 s so endpoints drop the pod first; `terminationGracePeriodSeconds: 30` | log shows `SIGTERM received: draining and closing` then `server closed, exit 0` |
-| Application tests | `node:test`, 7 tests (health, items, 404s, `/cpu`, `burn()`), pass 7 / fail 0 on Node 22 | `loadtest/test-results.log` (run on Node 20 before the base-image change; rerun on Node 22 passed 7/7 in the build step) |
+| Application tests | `node:test`, 7 tests (health, items, 404s, `/cpu`, `burn()`), pass 7 / fail 0 on Node 22 | `loadtest/test-results.log` (run in a `node:22-alpine` container) |
 | NetworkPolicy | Only pods labelled `inventory-client=true` may reach port 3000. Callers: the load-test pod and any future in-cluster client | `k8s/networkpolicy.yaml`, `loadtest/netpol-test.log` (labelled allowed, unlabelled blocked, RESULT: PASS) |
 | Image scan | The first image (Node 20 base) had HIGH findings and 2 CRITICAL, so it was rebuilt on `node:22-alpine` with `apk upgrade` and npm removed. Final image `1.2`: 0 HIGH/CRITICAL at scan time (2026-12-08, Trivy 0.76.1) | `loadtest/trivy-scan.log` |
 | Image digest | Deployment pins `kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0` | `loadtest/image-digest.txt` |
