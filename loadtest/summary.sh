@@ -7,7 +7,7 @@ import re, sys, statistics as st
 keys = {"scale-up began": r"SCALE-UP began at \+(\d+)s", "desired=10": r"DESIRED reached 10 at \+(\d+)s",
         "all 10 ready": r"ALL 10 READY at \+(\d+)s", "scale-down began": r"SCALE-DOWN began at \+(\d+)s",
         "back to 3": r"BACK TO MIN: 3 replicas at \+(\d+)s", "success %": r"success=([\d.]+)%",
-        "latency median ms": r"median=(\d+)", "latency p95 ms": r"p95=(\d+)"}
+        "latency median s": r"median=(\d+)", "latency p95 s": r"p95=(\d+)"}
 rows = {k: [] for k in keys}
 for n in sys.argv[1:]:
     t = open(f"run-{n}/timing.log").read()

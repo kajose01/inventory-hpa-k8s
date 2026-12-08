@@ -106,4 +106,31 @@ Several runs were excluded (stale load pod, overlapping runs, a run interrupted 
 The review PDF lists the repository postgres-statefulset-k8s and contains sections on PostgreSQL storage. This project is the Inventory HPA service in inventory-hpa-k8s; those sections belong to a different assignment.
 
 ## Limitations
-Not implemented: startupProbe, NetworkPolicy, automated endpoint tests, image vulnerability scan.
+Not covered: the SIGTERM handler is verified only by the pod-deletion log (`loadtest/sigterm-restart-evidence.log`), not by a unit test. Latency was measured in whole seconds (BusyBox `date` has no sub-second resolution), so millisecond latency is unknown. All timings come from one single-node k3s cluster with other workloads scaled down to free CPU, so they are not guaranteed elsewhere. The Trivy result is a point-in-time scan.
+
+## Hardening added after review
+
+| Item | What was done | Evidence |
+|---|---|---|
+| startupProbe | `/health`, every 2 s, up to 30 failures (60 s) before liveness applies | `k8s/deployment.yaml`, `loadtest/sigterm-restart-evidence.log` |
+| SIGTERM handling | `server.js` closes the server and exits 0 on SIGTERM; `preStop` sleeps 5 s so endpoints drop the pod first; `terminationGracePeriodSeconds: 30` | log shows `SIGTERM received: draining and closing` then `server closed, exit 0` |
+| Application tests | `node:test`, 7 tests (health, items, 404s, `/cpu`, `burn()`), pass 7 / fail 0 on Node 22 | `loadtest/test-results.log` (run on Node 20 before the base-image change; rerun on Node 22 passed 7/7 in the build step) |
+| NetworkPolicy | Only pods labelled `inventory-client=true` may reach port 3000. Callers: the load-test pod and any future in-cluster client | `k8s/networkpolicy.yaml`, `loadtest/netpol-test.log` (labelled allowed, unlabelled blocked, RESULT: PASS) |
+| Image scan | The first image (Node 20 base) had HIGH findings and 2 CRITICAL, so it was rebuilt on `node:22-alpine` with `apk upgrade` and npm removed. Final image `1.2`: 0 HIGH/CRITICAL at scan time (2026-12-08, Trivy 0.76.1) | `loadtest/trivy-scan.log` |
+| Image digest | Deployment pins `kaj1/inventory-service:1.2@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0` | `loadtest/image-digest.txt` |
+
+The scan of the earlier image was overwritten by the rescan, so its findings are not kept in the repo.
+
+## Load test runs 4-6 (image 1.2, request statistics)
+
+`loadtest/run.sh` now uses `set -Eeuo pipefail`, labels the load pod for the NetworkPolicy, records desired/current/ready/available replicas, request success and whole-second latency, pod timestamps and a per-run `hpa-describe.txt`. Summary: `loadtest/summary-runs-4-6.txt`.
+
+| Run | Scale-up began | Desired = 10 | All 10 Ready | Requests ok/total | Scale-down began | Back to 3 |
+|---|---|---|---|---|---|---|
+| 4 | +34 s | +45 s | +51 s | 3624/3624 | +98 s | +114 s |
+| 5 | +34 s | +46 s | +52 s | 3656/3656 | +114 s | +114 s |
+| 6 | +45 s | +57 s | +62 s | 3897/3897 | +98 s | +115 s |
+
+Median / range: scale-up began 34 s (34-45), desired = 10 at 46 s (45-57), all 10 Ready 52 s (51-62), back to 3 at 114 s (114-115). Request success was 100% in all runs; latency p95 and max were 1 s.
+
+Observed: the first scale-up step differed between runs (desired 7, 5 or 7), and scale-down went 10 to 3 in one run but 10 to 7 to 3 and 10 to 5 to 3 in others. This data does not explain why. A first attempt at run 4 was lost when the run was started twice and overwritten; an earlier failed attempt was caused by a bug in my latency timing (BusyBox `date` has no `%N`), not by the HPA.

@@ -1,0 +1,45 @@
+09:45:28 BASELINE
+09:45:28 desired=3 current=3 ready=3 available=3 cpu=1%
+09:45:28 LOAD START (6 parallel request loops; each request logs 'ms ok|fail' to /tmp/req.log)
+09:45:29 load-gen pod Ready
+09:45:29 desired=3 current=3 ready=3 available=3 cpu=1%
+09:45:35 desired=3 current=3 ready=3 available=3 cpu=1%
+09:45:41 desired=3 current=3 ready=3 available=3 cpu=1%
+09:45:46 desired=3 current=3 ready=3 available=3 cpu=1%
+09:45:52 desired=3 current=3 ready=3 available=3 cpu=1%
+09:45:58 desired=5 current=5 ready=3 available=3 cpu=76%
+09:46:03 SCALE-UP began at +34s (desired=5)
+09:46:04 desired=5 current=5 ready=5 available=5 cpu=76%
+09:46:10 desired=5 current=5 ready=5 available=5 cpu=76%
+09:46:15 DESIRED reached 10 at +46s
+09:46:15 desired=10 current=10 ready=5 available=5 cpu=224%
+09:46:21 ALL 10 READY at +52s
+09:46:21 holding load for 60s at max
+09:47:21 desired=10 current=10 ready=10 available=10 cpu=130%
+09:47:21 REQUESTS total=3656 ok=3656 fail=0 success=100.0%
+09:47:21 LATENCY_S median=0 p95=1 max=1
+09:47:21 LOAD STOP
+09:47:22 desired=10 current=10 ready=10 available=10 cpu=130%
+09:47:28 desired=10 current=10 ready=10 available=10 cpu=126%
+09:47:33 desired=10 current=10 ready=10 available=10 cpu=126%
+09:47:39 desired=10 current=10 ready=10 available=10 cpu=126%
+09:47:45 desired=10 current=10 ready=10 available=10 cpu=126%
+09:47:50 desired=10 current=10 ready=10 available=10 cpu=126%
+09:47:56 desired=10 current=10 ready=10 available=10 cpu=126%
+09:48:01 desired=10 current=10 ready=10 available=10 cpu=130%
+09:48:06 desired=10 current=10 ready=10 available=10 cpu=130%
+09:48:12 desired=10 current=10 ready=10 available=10 cpu=130%
+09:48:17 desired=10 current=10 ready=10 available=10 cpu=117%
+09:48:22 desired=10 current=10 ready=10 available=10 cpu=117%
+09:48:28 desired=10 current=10 ready=10 available=10 cpu=9%
+09:48:33 desired=10 current=10 ready=10 available=10 cpu=9%
+09:48:38 desired=10 current=10 ready=10 available=10 cpu=9%
+09:48:43 desired=10 current=10 ready=10 available=10 cpu=1%
+09:48:49 desired=10 current=10 ready=10 available=10 cpu=1%
+09:48:54 desired=10 current=10 ready=10 available=10 cpu=1%
+09:49:00 desired=10 current=10 ready=10 available=10 cpu=1%
+09:49:05 desired=10 current=10 ready=10 available=10 cpu=1%
+09:49:10 desired=10 current=10 ready=10 available=10 cpu=1%
+09:49:15 SCALE-DOWN began at +114s (desired=3)
+09:49:15 BACK TO MIN: 3 replicas at +114s
+09:49:15 RESULT: PASS

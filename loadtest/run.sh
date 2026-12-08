@@ -38,7 +38,7 @@ done
 log "BASELINE"; snap
 log "LOAD START (6 parallel request loops; each request logs 'ms ok|fail' to /tmp/req.log)"
 kubectl -n $NS run load-gen --image=busybox:1.36 --restart=Never --labels=inventory-client=true -- /bin/sh -c \
-  'for i in 1 2 3 4 5 6; do (while true; do s=$(date +%s%N); if wget -q -T 5 -O- http://inventory-service/cpu >/dev/null 2>&1; then r=ok; else r=fail; fi; e=$(date +%s%N); echo "$(( (e-s)/1000000 )) $r" >> /tmp/req.log; done) & done; wait'
+  'for i in 1 2 3 4 5 6; do (while true; do s=$(date +%s); if wget -q -T 5 -O- http://inventory-service/cpu >/dev/null 2>&1; then r=ok; else r=fail; fi; e=$(date +%s); echo "$((e-s)) $r" >> /tmp/req.log; done) & done; wait'
 kubectl -n $NS wait --for=condition=Ready pod/load-gen --timeout=90s || { log "FAIL: load-gen not Ready"; exit 1; }
 log "load-gen pod Ready"
 
@@ -56,9 +56,8 @@ if [ "$FAILED" -eq 0 ]; then
 fi
 kubectl -n $NS exec load-gen -- cat /tmp/req.log > "$DIR/requests.log" 2>/dev/null || true
 if [ -s "$DIR/requests.log" ]; then
-  awk '{t++; if($2=="ok")ok++; print $1 > "/tmp/lat.$$"} END{printf "REQUESTS total=%d ok=%d fail=%d success=%.1f%%\n", t, ok, t-ok, 100*ok/t}' "$DIR/requests.log" | while read -r l; do log "$l"; done
-  sort -n "/tmp/lat.$$" | awk '{a[NR]=$1} END{printf "LATENCY_MS median=%d p95=%d max=%d\n", a[int((NR+1)/2)], a[int(NR*0.95)], a[NR]}' | while read -r l; do log "$l"; done
-  rm -f "/tmp/lat.$$"
+  awk '{t++; if($2=="ok")ok++} END{printf "REQUESTS total=%d ok=%d fail=%d success=%.1f%%\n", t, ok, t-ok, 100*ok/t}' "$DIR/requests.log" | while read -r l; do log "$l"; done
+  awk '{print $1}' "$DIR/requests.log" | sort -n | awk '{a[NR]=$1} END{printf "LATENCY_S median=%d p95=%d max=%d\n", a[int((NR+1)/2)], a[int(NR*0.95)], a[NR]}' | while read -r l; do log "$l"; done
 fi
 if [ "$FAILED" -eq 0 ]; then
   log "LOAD STOP"

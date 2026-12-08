@@ -1,11 +1,14 @@
-# SIGTERM and restart evidence 2026-12-08T08:11:06Z
-pod "inventory-service-5f7468ff67-d7b67" deleted from inventory namespace
-== logs of the terminated pod inventory-service-5f7468ff67-d7b67
+# SIGTERM and restart evidence 2026-12-08T08:50:01Z
+imageID: docker.io/kaj1/inventory-service@sha256:d0f6ba1e4a6a6883b9d4e5f1faf706325cd392c0075b664c0ebb31cbd9dcd0d0
+pod "inventory-service-8559b895c5-66jx5" deleted from inventory namespace
+== logs of the terminated pod inventory-service-8559b895c5-66jx5
 inventory-service listening on 3000
+SIGTERM received: draining and closing
+server closed, exit 0
 deployment "inventory-service" successfully rolled out
-NAME                                 READY   STATUS    RESTARTS      AGE
-inventory-service-5f7468ff67-295sr   1/1     Running   0             33s
-inventory-service-5f7468ff67-hkh2v   1/1     Running   4 (37m ago)   17d
-inventory-service-5f7468ff67-vtcf9   1/1     Running   4 (37m ago)   17d
+NAME                                 READY   STATUS    RESTARTS   AGE
+inventory-service-8559b895c5-gwd9h   1/1     Running   0          29s
+inventory-service-8559b895c5-mbkkk   1/1     Running   0          26s
+inventory-service-8559b895c5-vf2hb   1/1     Running   0          14s
 == startupProbe
-
+{"failureThreshold":30,"httpGet":{"path":"/health","port":3000,"scheme":"HTTP"},"periodSeconds":2,"successThreshold":1,"timeoutSeconds":1}
